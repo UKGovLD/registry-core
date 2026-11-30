@@ -91,15 +91,15 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <oltu.oauth2.version>1.0.2</oltu.oauth2.version>
     <jersey.version>3.1.11</jersey.version>
-    <appbase.version>4.0.10</appbase.version>
+    <appbase.version>4.0.12</appbase.version>
     <jena.version>5.6.0</jena.version>
-    <tomcat.version>11.0.26</tomcat.version>
-    <lib.version>4.0.5</lib.version>
+    <tomcat.version>11.0.29</tomcat.version>
+    <lib.version>4.0.7</lib.version>
     <shiro.version>2.2.1</shiro.version>
     <log4j.version>2.26.1</log4j.version>
     <derby.version>10.17.1.0</derby.version>
-    <jackson.version>3.2.3</jackson.version>
-    <mockito.version>5.20.0</mockito.version>
+    <jackson.version>3.2.4</jackson.version>
+    <mockito.version>5.25.0</mockito.version>
     <jetty.version>12.1.13</jetty.version>
   </properties>
 
@@ -359,7 +359,7 @@
       <dependency>
           <groupId>commons-codec</groupId>
           <artifactId>commons-codec</artifactId>
-          <version>1.19.0</version>
+          <version>1.23.0</version>
       </dependency>
     <dependency>
       <groupId>javax.jms</groupId>
@@ -413,7 +413,7 @@
     <dependency>
         <groupId>ch.qos.logback</groupId>
         <artifactId>logback-classic</artifactId>
-        <version>1.6.3</version>
+        <version>1.6.6</version>
         <exclusions>
           <exclusion>
             <groupId>ch.qos.logback</groupId>
@@ -547,7 +547,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>
-      <version>2.22.3</version>
+      <version>2.22.4</version>
     </dependency>
     <dependency>
       <groupId>org.apache.httpcomponents</groupId>
