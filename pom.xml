@@ -381,11 +381,6 @@
         </exclusion>
       </exclusions>
     </dependency>
-      <dependency>
-          <groupId>org.json</groupId>
-          <artifactId>json</artifactId>
-          <version>20231013</version>
-      </dependency>
     <dependency>
       <groupId>org.apache.oltu.oauth2</groupId>
       <artifactId>org.apache.oltu.oauth2.jwt</artifactId>
@@ -408,7 +403,7 @@
     <dependency>
         <groupId>org.json</groupId>
         <artifactId>json</artifactId>
-        <version>20250107</version>
+        <version>20260719</version>
     </dependency>
     <dependency>
         <groupId>ch.qos.logback</groupId>
