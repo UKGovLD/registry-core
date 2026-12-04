@@ -424,7 +424,7 @@
     <dependency>
       <groupId>ch.qos.logback</groupId>
       <artifactId>logback-core</artifactId>
-      <version>1.6.3</version>
+      <version>1.6.6</version>
     </dependency>
     <dependency>
       <groupId>org.eclipse.jetty.ee10</groupId>
@@ -494,12 +494,6 @@
           <groupId>org.apache.httpcomponents</groupId>
           <artifactId>httpclient-cache</artifactId>
           <version>4.5.14</version>
-        <exclusions>
-          <exclusion>
-            <artifactId>commons-logging</artifactId>
-            <groupId>commons-logging</groupId>
-          </exclusion>
-        </exclusions>
       </dependency>
       <dependency>
           <groupId>com.github.jsonld-java</groupId>
@@ -557,10 +551,6 @@
         <exclusion>
           <artifactId>commons-codec</artifactId>
           <groupId>commons-codec</groupId>
-        </exclusion>
-        <exclusion>
-          <artifactId>commons-logging</artifactId>
-          <groupId>commons-logging</groupId>
         </exclusion>
       </exclusions>
     </dependency>
@@ -682,6 +672,11 @@
                     -Xshare:off
                     -Dtomcat.util.scan.StandardJarScanFilter.jarsToSkip=derby*.jar
                     --add-opens=java.base/java.net=ALL-UNNAMED
+                    --enable-native-access=ALL-UNNAMED
+                    --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+                    --add-opens=java.base/java.lang=ALL-UNNAMED
+                    --add-modules jdk.incubator.vector
+                    -Dorg.apache.lucene.store.MMapDirectory.enableMemorySegments=false
                 </argLine>
             </configuration>
         </plugin>
