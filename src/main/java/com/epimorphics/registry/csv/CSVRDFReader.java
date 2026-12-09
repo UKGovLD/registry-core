@@ -56,7 +56,13 @@ public class CSVRDFReader {
     protected String baseURI;
     
     public CSVRDFReader(InputStream ins, PrefixMapping prefixes) {
-        reader = new CSVReaderBuilder(new InputStreamReader(new BOMInputStream(ins), StandardCharsets.UTF_8))
+        BOMInputStream bom;
+        try {
+            bom = BOMInputStream.builder().setInputStream(ins).get();
+        } catch (IOException ioe) {
+            throw new EpiException("Problem reading BOM input stream", ioe);
+        }
+        reader = new CSVReaderBuilder(new InputStreamReader(bom, StandardCharsets.UTF_8))
                 .withCSVParser(new CSVParserBuilder().withEscapeChar(CSVParser.NULL_CHARACTER).build())
                 .build();
         this.prefixes = prefixes;

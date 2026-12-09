@@ -124,18 +124,18 @@ public class BacklogNotificationAgent implements NotificationAgent, Startup {
         }
 
         @Override public List<String> getTopics() {
-            String[] values = json.get("topics").asText().split(",");
+            String[] values = json.get("topics").asString().split(",");
             return Arrays.asList(values);
         }
 
         @Override public String getMessage() {
             JsonNode node = json.get("message");
             if (node != null) {
-                return node.asText();
+                return node.asString();
             } else return null;
         }
 
-        @Override public String getTarget() { return json.get("target").asText(); }
-        @Override public String getOperation() { return json.get("operation").asText(); }
+        @Override public String getTarget() { return json.get("target").asString(); }
+        @Override public String getOperation() { return json.get("operation").asString(); }
     }
 }

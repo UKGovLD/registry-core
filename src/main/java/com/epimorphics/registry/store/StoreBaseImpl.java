@@ -965,6 +965,17 @@ public class StoreBaseImpl extends ComponentBase implements StoreAPI {
             @Override public void start() { }
             @Override public void quad(Quad quad) { throw new UnsupportedOperationException();  }
             @Override public void prefix(String prefix, String iri) {  model.setNsPrefix(prefix, iri); }
+
+            @Override
+            public void version(String version) {
+                // do nothing
+            }
+
+            @Override
+            public void flush() {
+                StreamRDF.super.flush();
+            }
+
             @Override public void finish() {}
             @Override public void base(String base) { throw new UnsupportedOperationException(); }
         };
@@ -1098,6 +1109,11 @@ public class StoreBaseImpl extends ComponentBase implements StoreAPI {
             @Override
             public void prefix(String prefix, String iri) {
                 throw new UnsupportedOperationException();
+            }
+
+            @Override
+            public void version(String version) {
+                // do nothing
             }
 
             @Override

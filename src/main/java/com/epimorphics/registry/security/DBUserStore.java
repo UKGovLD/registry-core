@@ -26,7 +26,7 @@ import com.epimorphics.appbase.core.Shutdown;
 import com.epimorphics.appbase.core.Startup;
 import com.epimorphics.util.EpiException;
 import org.apache.jena.atlas.web.TypedInputStream;
-import org.apache.jena.riot.system.stream.StreamManager;
+import org.apache.jena.riot.system.streammgr.StreamManager;
 import org.apache.shiro.lang.util.ByteSource;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -82,7 +82,7 @@ public class DBUserStore extends BaseUserStore implements UserStore, Shutdown, S
                 if (!exists) {
                     startTransaction();
                     String schema;
-                    try (TypedInputStream input = StreamManager.get().open(DATABASE_SCHEMA)) {
+                    try (TypedInputStream input = StreamManager.get().openOrNull(DATABASE_SCHEMA)) {
                         schema = new String(input.readAllBytes());
                     }
                     Statement s = conn.createStatement();

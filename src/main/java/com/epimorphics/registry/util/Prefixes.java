@@ -25,7 +25,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 import org.apache.jena.riot.RDFDataMgr;
-import org.apache.jena.util.XMLChar;
+import org.apache.jena.util.XML10Char;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -150,11 +150,11 @@ public class Prefixes {
             pm.setNsPrefixes( defaultPrefixes );
             for (RegisterEntryInfo info : prefixesRegister.getMembers()) {
                 String prefix = info.getNotation();
-                if ( ! XMLChar.isValidNCName( prefix ) ) {
+                if ( !XML10Char.isValidNCName( prefix ) ) {
                     // Fall back on explicit prefix if available
                     Description defn = store.getCurrentVersion( info.getEntityURI() );
                     prefix = RDFUtil.getStringValue(defn.getRoot(), vann_prefix);
-                    if (prefix == null || prefix.isEmpty() || ! XMLChar.isValidNCName( prefix ) ) {
+                    if (prefix == null || prefix.isEmpty() || ! XML10Char.isValidNCName( prefix ) ) {
                         log.error("Can't find legal prefix for " + info.getEntityURI());
                         continue;
                     }

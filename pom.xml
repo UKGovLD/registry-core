@@ -3,7 +3,7 @@
   <groupId>com.github.ukgovld</groupId>
   <artifactId>registry-core</artifactId>
   <packaging>war</packaging>
-  <version>3.0.2-SNAPSHOT</version>
+  <version>4.0.0-SNAPSHOT</version>
   <name>Registry Core</name>
   <url>http://maven.apache.org</url>
 
@@ -91,10 +91,10 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <oltu.oauth2.version>1.0.2</oltu.oauth2.version>
     <jersey.version>3.1.11</jersey.version>
-    <appbase.version>4.0.12</appbase.version>
-    <jena.version>5.6.0</jena.version>
+    <appbase.version>5.0.0-SNAPSHOT</appbase.version>
+    <jena.version>6.3.0</jena.version>
     <tomcat.version>11.0.29</tomcat.version>
-    <lib.version>4.0.7</lib.version>
+    <lib.version>5.0.0-SNAPSHOT</lib.version>
     <shiro.version>2.2.1</shiro.version>
     <log4j.version>2.26.1</log4j.version>
     <derby.version>10.17.1.0</derby.version>
@@ -219,7 +219,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcprov-jdk18on</artifactId>
-      <version>1.85</version>
+      <version>1.87</version>
     </dependency>
 
     <dependency>

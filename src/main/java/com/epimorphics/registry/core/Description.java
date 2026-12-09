@@ -165,10 +165,7 @@ public class Description {
      * Remove all current values of the given property
      */
     public Description remove(Property p) {
-        for (StmtIterator si = root.listProperties(p); si.hasNext();) {
-            si.next();
-            si.remove();
-        }
+        root.removeAll(p);
         return this;
     }
 
