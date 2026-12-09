@@ -210,7 +210,16 @@
           <artifactId>log4j</artifactId>
           <groupId>log4j</groupId>
         </exclusion>
+        <exclusion>
+          <artifactId>bcprov-jdk18on</artifactId>
+          <groupId>org.bouncycastle</groupId>
+        </exclusion>
       </exclusions>
+    </dependency>
+    <dependency>
+      <groupId>org.bouncycastle</groupId>
+      <artifactId>bcprov-jdk18on</artifactId>
+      <version>1.85</version>
     </dependency>
 
     <dependency>
@@ -293,7 +302,13 @@
       <groupId>org.apache.shiro</groupId>
       <artifactId>shiro-core</artifactId>
          <classifier>jakarta</classifier>
-    </dependency>
+       <exclusions>
+         <exclusion>
+           <artifactId>bcprov-jdk18on</artifactId>
+           <groupId>org.bouncycastle</groupId>
+         </exclusion>
+       </exclusions>
+     </dependency>
       <dependency>
           <groupId>org.apache.derby</groupId>
           <artifactId>derby</artifactId>
